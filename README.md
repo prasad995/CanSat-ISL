@@ -19,14 +19,17 @@ Designed and routed a **2-layer PCB** in EasyEDA for a CanSat mission, integrati
 | Stability | 1.45 cal |
 | Flight Configuration | HP-H135W-6 |
 
-### Flight Profile
-![Flight Profile](Simulation/Flight_Profile.png)
 
 ### Rocket Configuration
 
 | 2D Internal Layout | 3D Rocket View |
 |---|---|
 | ![2D Rocket Design](Simulation/Rocket_Design_2D.png) | ![3D Rocket Design](Simulation/Rocket_Design_3D.png) |
+
+
+### Flight Profile
+![Flight Profile](Simulation/Flight_Profile.png)
+
 
 ### Key Performance Metrics
 - **Apogee:** 1269 m
